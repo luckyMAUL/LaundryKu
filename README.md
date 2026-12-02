@@ -16,7 +16,7 @@ Anggota 4	Progres laundry	Detail pesanan dan perubahan status
 ## Sprint Goal
 Membangun aplikasi LaundryKu untuk memudahkan pengelolaan pesanan, pencatatan transaksi, pemantauan proses laundry, dan pengelolaan pembayaran secara digital.
 
-##Sprint Backlog berisi kartu,
+## Sprint Backlog berisi kartu,
 
 ## Definition of Done (DoD)
 * Kode fitur sudah digabung (merge) ke branch utama (`main`) tanpa konflik atau error.
