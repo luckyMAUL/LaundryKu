@@ -14,6 +14,7 @@ Anggota 3	Penimbangan	Input berat, foto, dan perhitungan biaya
 Anggota 4	Progres laundry	Detail pesanan dan perubahan status
 
 ## Sprint Goal
+Membangun aplikasi LaundryKu untuk memudahkan pengelolaan pesanan, pencatatan transaksi, pemantauan proses laundry, dan pengelolaan pembayaran secara digital.
 
 ## Definition of Done (DoD)
 
