@@ -17,5 +17,10 @@ Anggota 4	Progres laundry	Detail pesanan dan perubahan status
 Membangun aplikasi LaundryKu untuk memudahkan pengelolaan pesanan, pencatatan transaksi, pemantauan proses laundry, dan pengelolaan pembayaran secara digital.
 
 ## Definition of Done (DoD)
-
+* Kode fitur sudah digabung (merge) ke branch utama (`main`) tanpa konflik atau error.
+* Tampilan dan alur fitur sudah sesuai dengan prototipe Figma Pertemuan 10.
+* Fitur sudah diuji coba di perangkat mobile/emulator dan berjalan normal (termasuk input data, upload foto bukti timbangan, kalkulasi biaya otomatis, dan perubahan status).
+* Tidak ada kunci API (API key), kata sandi, atau data sensitif yang ikut ter-upload ke repositori.
+* Product Owner sudah memeriksa dan menyetujui hasil fitur sebelum kartu dipindahkan ke kolom Done.
+  
 ## Papan Kerja Tim
