@@ -16,3 +16,5 @@ Anggota 4	Progres laundry	Detail pesanan dan perubahan status
 ## Sprint Goal
 
 ## Definition of Done (DoD)
+
+## Papan Kerja Tim
