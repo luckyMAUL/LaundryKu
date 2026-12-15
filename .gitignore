@@ -47,3 +47,25 @@ app.*.map.json
 # Widget Preview related
 .widget_preview/
 .agents/
+
+# Firebase config (generate ulang dengan `flutterfire configure`)
+lib/firebase_options.dart
+android/app/google-services.json
+ios/Runner/GoogleService-Info.plist
+macos/Runner/GoogleService-Info.plist
+.firebaserc
+.firebase/
+
+# Environment & secrets (jangan pernah commit kredensial)
+.env
+.env.*
+!.env.example
+key.properties
+*.jks
+*.keystore
+*.p12
+*.mobileprovision
+
+# Tooling lokal & ekspor desain internal
+.opencode/
+/docs/pages/
