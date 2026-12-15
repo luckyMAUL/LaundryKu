@@ -1,3 +1,5 @@
+import 'dart:async';
+
 import 'package:material_ui/material_ui.dart';
 
 import '../../../../domain/models/notification_item.dart';
@@ -7,6 +9,8 @@ class NotificationsViewModel extends ChangeNotifier {
   NotificationsViewModel(this._repository);
 
   final LaundryRepository _repository;
+
+  StreamSubscription<List<NotificationItem>>? _subscription;
 
   List<NotificationItem> _items = const [];
   bool isLoading = false;
@@ -24,18 +28,27 @@ class NotificationsViewModel extends ChangeNotifier {
 
   int get unreadCount => _items.where((item) => !item.isRead).length;
 
-  Future<void> load() async {
+  /// Memuat notifikasi sekaligus berlangganan pembaruan real-time
+  /// (Firestore `snapshots()`; Mock meng-emit sekali).
+  void load() {
     isLoading = true;
     errorMessage = null;
     notifyListeners();
-    try {
-      _items = await _repository.getNotifications();
-    } catch (_) {
-      errorMessage = 'Gagal memuat notifikasi.';
-    } finally {
-      isLoading = false;
-      notifyListeners();
-    }
+
+    _subscription?.cancel();
+    _subscription = _repository.watchNotifications().listen(
+      (items) {
+        _items = items;
+        isLoading = false;
+        errorMessage = null;
+        notifyListeners();
+      },
+      onError: (Object _) {
+        isLoading = false;
+        errorMessage = 'Gagal memuat notifikasi.';
+        notifyListeners();
+      },
+    );
   }
 
   Future<void> markAllRead() async {
@@ -50,5 +63,11 @@ class NotificationsViewModel extends ChangeNotifier {
         .map((item) => item.id == id ? item.copyWith(isRead: true) : item)
         .toList();
     notifyListeners();
+  }
+
+  @override
+  void dispose() {
+    _subscription?.cancel();
+    super.dispose();
   }
 }

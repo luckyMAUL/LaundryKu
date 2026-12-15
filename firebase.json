@@ -1,0 +1,28 @@
+{
+  "firestore": {
+    "rules": "firestore.rules"
+  },
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "laundryku-f51d4",
+          "appId": "1:358687308106:android:5f1e0826d9656c5c73e9b3",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "laundryku-f51d4",
+          "configurations": {
+            "android": "1:358687308106:android:5f1e0826d9656c5c73e9b3",
+            "ios": "1:358687308106:ios:433bc47a6526c32673e9b3",
+            "macos": "1:358687308106:ios:433bc47a6526c32673e9b3",
+            "web": "1:358687308106:web:cf343d9e1c4d5cb373e9b3",
+            "windows": "1:358687308106:web:3e0fca3e9d2981ad73e9b3"
+          }
+        }
+      }
+    }
+  }
+}

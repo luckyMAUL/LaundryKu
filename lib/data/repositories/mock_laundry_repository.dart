@@ -36,6 +36,9 @@ class MockLaundryRepository implements LaundryRepository {
   Future<Order> getOrder(String orderId) => _apiService.fetchOrder(orderId);
 
   @override
+  Stream<List<Order>> watchOrders() => Stream.fromFuture(getOrders());
+
+  @override
   Future<Order> payOrder(String orderId, PaymentMethod method) =>
       _apiService.payOrder(orderId, method);
 
@@ -50,6 +53,10 @@ class MockLaundryRepository implements LaundryRepository {
   @override
   Future<void> markAllNotificationsRead() =>
       _apiService.markAllNotificationsRead();
+
+  @override
+  Stream<List<NotificationItem>> watchNotifications() =>
+      Stream.fromFuture(getNotifications());
 
   @override
   Future<Customer> updateAddress(Address address) async {

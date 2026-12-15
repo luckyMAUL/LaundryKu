@@ -13,11 +13,19 @@ abstract interface class LaundryRepository {
   Future<List<Order>> getOrders();
   Future<Order> getOrder(String orderId);
 
+  /// Stream daftar pesanan pengguna (real-time pada Firestore,
+  /// emit sekali pada Mock).
+  Stream<List<Order>> watchOrders();
+
   Future<Order> payOrder(String orderId, PaymentMethod method);
   Future<Order> confirmOrderReceived(String orderId);
 
   Future<List<NotificationItem>> getNotifications();
   Future<void> markAllNotificationsRead();
+
+  /// Stream notifikasi pengguna (real-time pada Firestore,
+  /// emit sekali pada Mock).
+  Stream<List<NotificationItem>> watchNotifications();
 
   Future<Customer> updateAddress(Address address);
 }
