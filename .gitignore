@@ -1,0 +1,21 @@
+# Environment variables (NEVER commit secrets)
+.env
+.env.local
+.env.*.local
+app/.env
+web/.env.local
+
+# Flutter / Dart
+app/.dart_tool/
+app/build/
+app/.flutter-plugins
+app/.flutter-plugins-dependencies
+
+# Next.js / Node
+web/.next/
+web/node_modules/
+web/out/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
