@@ -96,4 +96,7 @@ Papan kerja **Trello** digunakan untuk memantau perkembangan pekerjaan tim denga
 
 🔗 **Tautan Papan Kerja Trello:** [Buka Papan Trello LaundryKu](https://trello.com/invite/b/6b0fccc5a2715d779084fcc3/ATTI19aa151fcbf52b3fc89aae2a6581639c9B036E58/my-trello-board)
 
+Link Youtube
+(https://youtube.com/shorts/w5529aHdI8E?is=z4FpoEW2Ph8L4os1)
+
 
